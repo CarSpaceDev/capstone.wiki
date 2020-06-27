@@ -1,1 +1,3 @@
-# Welcome to CarSpace!
+- [Home](https://github.com/CarSpaceDev/capstone/wiki/Home)
+- [Sprints](https://github.com/CarSpaceDev/capstone/wiki/Sprints)
+  - [Sprint 1 (2020 June 29 - July 14)](https://github.com/CarSpaceDev/capstone/wiki/Sprints#Sprint-1-(2020-June-29-to-July-14))
